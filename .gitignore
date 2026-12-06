@@ -17,3 +17,7 @@ flagship/_render.html
 
 # 輪播/素材發布：本機發布設定（圖片本身要 commit 當圖床）
 lifeplanning/_carousel.json
+
+# 圖卡渲染暫存
+quote_card/_render.html
+quote_card/_test.*
